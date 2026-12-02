@@ -1,8 +1,8 @@
 # Privacy Policy — Na Ponta da Língua: Word Game
 
-**Last updated:** December 2, 2026
+**Last updated:** November 10, 2026
 
-**Document version:** 1.1
+**Document version:** 1.0
 
 > The Brazilian Portuguese version of this policy is the primary document; this is its English
 > counterpart. Where the two differ, the Portuguese text governs in Brazil.
@@ -12,14 +12,9 @@
 ## 1. Who we are
 
 **Na Ponta da Língua: Palavras** (Google Play package `com.talero.napontadalngua`) is developed
-and published by **Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps** ("Talero Apps",
-"we", "us"), an individual entrepreneur registered in Georgia.
+and published by **Talero** ("we", "us").
 
-- **Data controller (LGPD art. 5, VI; GDPR art. 4(7)):** Individual Entrepreneur LEU KRASOUSKI,
-  trading as Talero Apps
-- **Registration:** Registry of Entrepreneurs of Georgia (National Agency of Public Registry),
-  identification number 306553501
-- **Location:** Tbilisi, Georgia; postal address available on request at talero.dev@gmail.com
+- **Data controller (LGPD art. 5, VI; GDPR art. 4(7)):** Talero
 - **Privacy contact e-mail:** **talero.dev@gmail.com**
 - **Website:** https://github.com/talero-dev/napontadalngua-privacy-policy
 
@@ -223,14 +218,9 @@ processing based on legitimate interests, and withdrawal of consent at any time 
 affect processing already carried out). You may also lodge a complaint with your national
 supervisory authority.
 
-Talero Apps is established in Georgia, outside the EU, the EEA and the United Kingdom. We have not
-designated a representative under Art. 27 GDPR or Art. 27 UK GDPR; you can contact us directly at
-**talero.dev@gmail.com**.
-
 Because Google's servers are located in, among other places, the United States, international
 transfers occur. Google states that it relies on Standard Contractual Clauses and the Data Privacy
 Framework for those transfers — details at <https://business.safety.google/privacy/>.
-Messages you send us by e-mail are handled by us in Georgia.
 
 ### 8.3 United States (CCPA/CPRA and equivalent state laws)
 
@@ -323,43 +313,27 @@ When this policy changes materially we update the date at the top, publish the n
 same URL and notify you inside the app on next launch. Continuing to use the app after a change
 means you are aware of the new version.
 
-### Version history
-
-- **1.1 (December 2, 2026):** operator identity updated to the Georgian individual entrepreneur
-  (Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps). No change to the data collected.
-- **1.0 (November 10, 2026):** first version.
-
 ## 14. Contact us
 
-- **Data controller:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
-- **Registration:** Registry of Entrepreneurs of Georgia (National Agency of Public Registry),
-  identification number 306553501
-- **Location:** Tbilisi, Georgia (postal address available on request at talero.dev@gmail.com)
-- **Privacy contact:** talero.dev@gmail.com
+**Data controller:** Talero
+**Privacy contact:** talero.dev@gmail.com
 
 ---
 
 # Política de Privacidade (Português) — Na Ponta da Língua: Palavras
 
-**Última atualização:** 2 de dezembro de 2026
+**Última atualização:** 10 de novembro de 2026
 
-**Versão do documento:** 1.1
+**Versão do documento:** 1.0
 
 ---
 
 ## 1. Quem somos
 
 O aplicativo **Na Ponta da Língua: Palavras** (identificador na Google Play:
-`com.talero.napontadalngua`) é desenvolvido e publicado por **Individual Entrepreneur LEU
-KRASOUSKI, que atua sob o nome comercial Talero Apps** ("Talero Apps"), empresário individual
-registrado na Geórgia, doravante "nós".
+`com.talero.napontadalngua`) é desenvolvido e publicado por **Talero**, doravante "nós".
 
-- **Controlador dos dados (LGPD, art. 5º, VI):** Individual Entrepreneur LEU KRASOUSKI, que atua
-  sob o nome comercial Talero Apps
-- **Registro:** Registro de Empresários da Geórgia (Agência Nacional do Registro Público), número
-  de identificação 306553501
-- **Localização:** Tbilisi, Geórgia; endereço postal disponível mediante solicitação pelo e-mail
-  talero.dev@gmail.com
+- **Controlador dos dados (LGPD, art. 5º, VI):** Talero
 - **E-mail de contato para privacidade:** **talero.dev@gmail.com**
 - **Site:** https://github.com/talero-dev/napontadalngua-privacy-policy
 
@@ -568,14 +542,9 @@ tratamento baseado em interesse legítimo e de retirar o consentimento a qualque
 não afeta o tratamento já realizado). Também pode reclamar à autoridade de proteção de dados do
 seu país.
 
-A Talero Apps está estabelecida na Geórgia, fora da União Europeia, do Espaço Econômico Europeu e
-do Reino Unido. Não designamos representante nos termos do art. 27 do GDPR nem do art. 27 do UK
-GDPR; você pode falar diretamente com a gente pelo e-mail **talero.dev@gmail.com**.
-
 Como os servidores do Google ficam, entre outros lugares, nos Estados Unidos, há transferência
 internacional de dados. O Google declara utilizar Cláusulas Contratuais Padrão e o Data Privacy
 Framework para essas transferências — detalhes em <https://business.safety.google/privacy/>.
-As mensagens que você nos envia por e-mail são tratadas por nós na Geórgia.
 
 ### 8.3 Estados Unidos (CCPA/CPRA e leis estaduais equivalentes)
 
@@ -670,19 +639,7 @@ Quando esta política mudar de forma relevante, atualizamos a data no topo, publ
 nova nesta mesma URL e avisamos dentro do app na próxima abertura. Continuar usando o app depois
 da mudança significa que você tomou conhecimento da versão nova.
 
-### Histórico de versões
-
-- **1.1 (2 de dezembro de 2026):** atualizada a identificação do responsável pelo app, que passa a
-  ser o empresário individual registrado na Geórgia (Individual Entrepreneur LEU KRASOUSKI, que
-  atua sob o nome comercial Talero Apps). Nenhuma mudança nos dados coletados.
-- **1.0 (10 de novembro de 2026):** primeira versão.
-
 ## 14. Fale com a gente
 
-- **Controlador dos dados:** Individual Entrepreneur LEU KRASOUSKI, que atua sob o nome comercial
-  Talero Apps
-- **Registro:** Registro de Empresários da Geórgia (Agência Nacional do Registro Público), número
-  de identificação 306553501
-- **Localização:** Tbilisi, Geórgia (endereço postal disponível mediante solicitação pelo e-mail
-  talero.dev@gmail.com)
-- **Contato de privacidade:** talero.dev@gmail.com
+**Controlador dos dados:** Talero
+**Contato de privacidade:** talero.dev@gmail.com
