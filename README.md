@@ -17,8 +17,8 @@ and published by **Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
 
 - **Data controller (LGPD art. 5, VI; GDPR art. 4(7)):** Individual Entrepreneur LEU KRASOUSKI,
   trading as Talero Apps
-- **Registration:** registered in the Registry of Entrepreneurs of Georgia (National Agency of
-  Public Registry), identification number 306553501
+- **Registration:** Registry of Entrepreneurs of Georgia (National Agency of Public Registry),
+  identification number 306553501
 - **Location:** Tbilisi, Georgia; postal address available on request at talero.dev@gmail.com
 - **Privacy contact e-mail:** **talero.dev@gmail.com**
 - **Website:** https://github.com/talero-dev/napontadalngua-privacy-policy
@@ -209,8 +209,6 @@ exercise rights over data held by Google you will need your Advertising ID (sect
 can simply use **Delete my data** and reset that ID, which achieves the same result in practice.
 Write to **talero.dev@gmail.com** and we will walk you through it.
 
-Messages you send us by e-mail are handled by us in Georgia.
-
 Complaints may be addressed to the Brazilian data protection authority,
 **ANPD**: <https://www.gov.br/anpd>.
 
@@ -353,13 +351,13 @@ means you are aware of the new version.
 
 O aplicativo **Na Ponta da Língua: Palavras** (identificador na Google Play:
 `com.talero.napontadalngua`) é desenvolvido e publicado por **Individual Entrepreneur LEU
-KRASOUSKI, sob o nome comercial Talero Apps** ("Talero Apps"), empresário individual registrado na
-Geórgia, doravante "nós".
+KRASOUSKI, que atua sob o nome comercial Talero Apps** ("Talero Apps"), empresário individual
+registrado na Geórgia, doravante "nós".
 
-- **Controlador dos dados (LGPD, art. 5º, VI):** Individual Entrepreneur LEU KRASOUSKI, sob o nome
-  comercial Talero Apps
-- **Registro:** inscrito no Registro de Empreendedores da Geórgia (Agência Nacional do Registro
-  Público), número de identificação 306553501
+- **Controlador dos dados (LGPD, art. 5º, VI):** Individual Entrepreneur LEU KRASOUSKI, que atua
+  sob o nome comercial Talero Apps
+- **Registro:** Registro de Empresários da Geórgia (Agência Nacional do Registro Público), número
+  de identificação 306553501
 - **Localização:** Tbilisi, Geórgia; endereço postal disponível mediante solicitação pelo e-mail
   talero.dev@gmail.com
 - **E-mail de contato para privacidade:** **talero.dev@gmail.com**
@@ -556,8 +554,6 @@ e-mail**. Para exercer os direitos sobre os dados guardados pelo Google, você p
 publicidade (item 6.3) — ou pode simplesmente usar **Apagar meus dados** e resetar o ID, o que
 resolve na prática. Escreva para **talero.dev@gmail.com** que a gente ajuda no passo a passo.
 
-As mensagens que você nos envia por e-mail são tratadas por nós na Geórgia.
-
 Reclamações podem ser dirigidas à **Autoridade Nacional de Proteção de Dados (ANPD)**:
 <https://www.gov.br/anpd>.
 
@@ -677,16 +673,16 @@ da mudança significa que você tomou conhecimento da versão nova.
 ### Histórico de versões
 
 - **1.1 (2 de dezembro de 2026):** atualizada a identificação do responsável pelo app, que passa a
-  ser o empresário individual registrado na Geórgia (Individual Entrepreneur LEU KRASOUSKI, sob o
-  nome comercial Talero Apps). Nenhuma mudança nos dados coletados.
+  ser o empresário individual registrado na Geórgia (Individual Entrepreneur LEU KRASOUSKI, que
+  atua sob o nome comercial Talero Apps). Nenhuma mudança nos dados coletados.
 - **1.0 (10 de novembro de 2026):** primeira versão.
 
 ## 14. Fale com a gente
 
-- **Controlador dos dados:** Individual Entrepreneur LEU KRASOUSKI, sob o nome comercial Talero
-  Apps
-- **Registro:** Registro de Empreendedores da Geórgia (Agência Nacional do Registro Público),
-  número de identificação 306553501
+- **Controlador dos dados:** Individual Entrepreneur LEU KRASOUSKI, que atua sob o nome comercial
+  Talero Apps
+- **Registro:** Registro de Empresários da Geórgia (Agência Nacional do Registro Público), número
+  de identificação 306553501
 - **Localização:** Tbilisi, Geórgia (endereço postal disponível mediante solicitação pelo e-mail
   talero.dev@gmail.com)
 - **Contato de privacidade:** talero.dev@gmail.com
