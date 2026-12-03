@@ -12,10 +12,12 @@
 ## 1. Who we are
 
 **Na Ponta da Língua: Palavras** (Google Play package `com.talero.napontadalngua`) is developed
-and published by **Leu Krasouski, trading as Talero Apps** ("Talero Apps", "we", "us").
+and published by **Leu Krasouski, trading as Talero Apps** (sole trader registered in Poland,
+NIP 9522253012, REGON 527911009) ("Talero Apps", "we", "us").
 
 - **Data controller (LGPD art. 5, VI; GDPR art. 4(7)):** Leu Krasouski, trading as Talero Apps
-- **Location:** Warsaw, Poland (postal address available on request at talero.dev@gmail.com)
+  (sole trader registered in Poland, NIP 9522253012, REGON 527911009)
+- **Address:** ul. Mieczysława Pożaryskiego 65, 04-632 Warszawa, Poland
 - **Privacy contact e-mail:** **talero.dev@gmail.com**
 - **Website:** https://github.com/talero-dev/napontadalngua-privacy-policy
 
@@ -322,14 +324,16 @@ means you are aware of the new version.
 
 ### Version history
 
-- **1.1 (December 3, 2026):** operator identity stated: Leu Krasouski (Talero Apps), Warsaw,
-  Poland; no change to data processing.
+- **1.1 (December 3, 2026):** operator identity stated: Leu Krasouski (Talero Apps; NIP
+  9522253012, REGON 527911009), ul. Mieczysława Pożaryskiego 65, 04-632 Warszawa, Poland; no
+  change to data processing.
 - **1.0 (November 10, 2026):** first version.
 
 ## 14. Contact us
 
-- **Data controller:** Leu Krasouski, trading as Talero Apps
-- **Location:** Warsaw, Poland (postal address available on request at talero.dev@gmail.com)
+- **Data controller:** Leu Krasouski, trading as Talero Apps (sole trader registered in Poland,
+  NIP 9522253012, REGON 527911009)
+- **Address:** ul. Mieczysława Pożaryskiego 65, 04-632 Warszawa, Poland
 - **Privacy contact:** talero.dev@gmail.com
 
 ---
@@ -346,12 +350,12 @@ means you are aware of the new version.
 
 O aplicativo **Na Ponta da Língua: Palavras** (identificador na Google Play:
 `com.talero.napontadalngua`) é desenvolvido e publicado por **Leu Krasouski, que atua sob o
-nome comercial Talero Apps** ("Talero Apps"), doravante "nós".
+nome comercial Talero Apps** (empresário individual registrado na Polônia, NIP 9522253012,
+REGON 527911009) ("Talero Apps"), doravante "nós".
 
 - **Controlador dos dados (LGPD, art. 5º, VI):** Leu Krasouski, que atua sob o nome comercial
-  Talero Apps
-- **Localização:** Varsóvia, Polônia (endereço postal disponível mediante solicitação em
-  talero.dev@gmail.com)
+  Talero Apps (empresário individual registrado na Polônia, NIP 9522253012, REGON 527911009)
+- **Endereço:** ul. Mieczysława Pożaryskiego 65, 04-632 Varsóvia, Polônia
 - **E-mail de contato para privacidade:** **talero.dev@gmail.com**
 - **Site:** https://github.com/talero-dev/napontadalngua-privacy-policy
 
@@ -667,12 +671,13 @@ da mudança significa que você tomou conhecimento da versão nova.
 ### Histórico de versões
 
 - **1.1 (3 de dezembro de 2026):** identificação do responsável declarada: Leu Krasouski (Talero
-  Apps), Varsóvia, Polônia; nenhuma mudança no tratamento de dados.
+  Apps; NIP 9522253012, REGON 527911009), ul. Mieczysława Pożaryskiego 65, 04-632 Varsóvia,
+  Polônia; nenhuma mudança no tratamento de dados.
 - **1.0 (10 de novembro de 2026):** primeira versão.
 
 ## 14. Fale com a gente
 
 - **Controlador dos dados:** Leu Krasouski, que atua sob o nome comercial Talero Apps
-- **Localização:** Varsóvia, Polônia (endereço postal disponível mediante solicitação em
-  talero.dev@gmail.com)
+  (empresário individual registrado na Polônia, NIP 9522253012, REGON 527911009)
+- **Endereço:** ul. Mieczysława Pożaryskiego 65, 04-632 Varsóvia, Polônia
 - **Contato de privacidade:** talero.dev@gmail.com
