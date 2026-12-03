@@ -1,8 +1,8 @@
 # Privacy Policy — Na Ponta da Língua: Word Game
 
-**Last updated:** November 10, 2026
+**Last updated:** December 3, 2026
 
-**Document version:** 1.0
+**Document version:** 1.1
 
 > The Brazilian Portuguese version of this policy is the primary document; this is its English
 > counterpart. Where the two differ, the Portuguese text governs in Brazil.
@@ -12,9 +12,10 @@
 ## 1. Who we are
 
 **Na Ponta da Língua: Palavras** (Google Play package `com.talero.napontadalngua`) is developed
-and published by **Talero** ("we", "us").
+and published by **Leu Krasouski, trading as Talero Apps** ("Talero Apps", "we", "us").
 
-- **Data controller (LGPD art. 5, VI; GDPR art. 4(7)):** Talero
+- **Data controller (LGPD art. 5, VI; GDPR art. 4(7)):** Leu Krasouski, trading as Talero Apps
+- **Location:** Warsaw, Poland (postal address available on request at talero.dev@gmail.com)
 - **Privacy contact e-mail:** **talero.dev@gmail.com**
 - **Website:** https://github.com/talero-dev/napontadalngua-privacy-policy
 
@@ -215,8 +216,14 @@ for crash reporting, security and aggregate measurement.
 
 You have the right of access, rectification, erasure, restriction, portability, objection to
 processing based on legitimate interests, and withdrawal of consent at any time (which does not
-affect processing already carried out). You may also lodge a complaint with your national
-supervisory authority.
+affect processing already carried out).
+
+Talero Apps is established in the European Union (Poland), so no representative under Art. 27 GDPR
+is needed. You may lodge a complaint with the Polish supervisory authority, the President of the
+Personal Data Protection Office (Prezes Urzędu Ochrony Danych Osobowych, UODO,
+<https://uodo.gov.pl>), or with the supervisory authority of your own EU/EEA country; in the United
+Kingdom or Switzerland, with your national supervisory authority. We have not appointed a
+representative under Art. 27 UK GDPR; you can contact us directly at **talero.dev@gmail.com**.
 
 Because Google's servers are located in, among other places, the United States, international
 transfers occur. Google states that it relies on Standard Contractual Clauses and the Data Privacy
@@ -313,27 +320,38 @@ When this policy changes materially we update the date at the top, publish the n
 same URL and notify you inside the app on next launch. Continuing to use the app after a change
 means you are aware of the new version.
 
+### Version history
+
+- **1.1 (December 3, 2026):** operator identity stated: Leu Krasouski (Talero Apps), Warsaw,
+  Poland; no change to data processing.
+- **1.0 (November 10, 2026):** first version.
+
 ## 14. Contact us
 
-**Data controller:** Talero
-**Privacy contact:** talero.dev@gmail.com
+- **Data controller:** Leu Krasouski, trading as Talero Apps
+- **Location:** Warsaw, Poland (postal address available on request at talero.dev@gmail.com)
+- **Privacy contact:** talero.dev@gmail.com
 
 ---
 
 # Política de Privacidade (Português) — Na Ponta da Língua: Palavras
 
-**Última atualização:** 10 de novembro de 2026
+**Última atualização:** 3 de dezembro de 2026
 
-**Versão do documento:** 1.0
+**Versão do documento:** 1.1
 
 ---
 
 ## 1. Quem somos
 
 O aplicativo **Na Ponta da Língua: Palavras** (identificador na Google Play:
-`com.talero.napontadalngua`) é desenvolvido e publicado por **Talero**, doravante "nós".
+`com.talero.napontadalngua`) é desenvolvido e publicado por **Leu Krasouski, que atua sob o
+nome comercial Talero Apps** ("Talero Apps"), doravante "nós".
 
-- **Controlador dos dados (LGPD, art. 5º, VI):** Talero
+- **Controlador dos dados (LGPD, art. 5º, VI):** Leu Krasouski, que atua sob o nome comercial
+  Talero Apps
+- **Localização:** Varsóvia, Polônia (endereço postal disponível mediante solicitação em
+  talero.dev@gmail.com)
 - **E-mail de contato para privacidade:** **talero.dev@gmail.com**
 - **Site:** https://github.com/talero-dev/napontadalngua-privacy-policy
 
@@ -539,8 +557,15 @@ legítimo** (art. 6º(1)(f)) para relatórios de falha, segurança e medição a
 
 Você tem direito de acesso, retificação, apagamento, limitação, portabilidade, oposição ao
 tratamento baseado em interesse legítimo e de retirar o consentimento a qualquer momento (o que
-não afeta o tratamento já realizado). Também pode reclamar à autoridade de proteção de dados do
-seu país.
+não afeta o tratamento já realizado).
+
+A Talero Apps está estabelecida na União Europeia (Polônia), por isso não é necessário um
+representante nos termos do art. 27 do GDPR. Você pode reclamar à autoridade de controle polonesa,
+o Presidente do Escritório de Proteção de Dados Pessoais (Prezes Urzędu Ochrony Danych Osobowych,
+UODO, <https://uodo.gov.pl>), ou à autoridade de proteção de dados do seu próprio país da UE/EEE;
+no Reino Unido ou na Suíça, à autoridade de proteção de dados do seu país. Não designamos
+representante nos termos do art. 27 do UK GDPR; você pode falar diretamente com a gente pelo
+e-mail **talero.dev@gmail.com**.
 
 Como os servidores do Google ficam, entre outros lugares, nos Estados Unidos, há transferência
 internacional de dados. O Google declara utilizar Cláusulas Contratuais Padrão e o Data Privacy
@@ -639,7 +664,15 @@ Quando esta política mudar de forma relevante, atualizamos a data no topo, publ
 nova nesta mesma URL e avisamos dentro do app na próxima abertura. Continuar usando o app depois
 da mudança significa que você tomou conhecimento da versão nova.
 
+### Histórico de versões
+
+- **1.1 (3 de dezembro de 2026):** identificação do responsável declarada: Leu Krasouski (Talero
+  Apps), Varsóvia, Polônia; nenhuma mudança no tratamento de dados.
+- **1.0 (10 de novembro de 2026):** primeira versão.
+
 ## 14. Fale com a gente
 
-**Controlador dos dados:** Talero
-**Contato de privacidade:** talero.dev@gmail.com
+- **Controlador dos dados:** Leu Krasouski, que atua sob o nome comercial Talero Apps
+- **Localização:** Varsóvia, Polônia (endereço postal disponível mediante solicitação em
+  talero.dev@gmail.com)
+- **Contato de privacidade:** talero.dev@gmail.com
